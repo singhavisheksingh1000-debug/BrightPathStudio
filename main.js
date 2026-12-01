@@ -109,7 +109,7 @@
       {title:"Women's Wellness & Life Reset",subtitle:'Self-care, goals, routines & a fresh start — one page at a time',kicker:'04 • WELLNESS',image:'https://images.pexels.com/photos/8032750/pexels-photo-8032750.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-wellness.html',alt:'Women wellness and life reset planner'},
       {title:'Students & Career Success',subtitle:'Career goals, job search, resume, interview & professional planning',kicker:'05 • STUDENTS & CAREER',image:'https://images.pexels.com/photos/7014782/pexels-photo-7014782.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-students-career.html',alt:'Student and career success planner'},
       {title:'Kids Activity Printables',subtitle:'Creative activities, puzzles, coloring, games & learning fun',kicker:'06 • KIDS & FAMILY',image:'https://images.pexels.com/photos/8612990/pexels-photo-8612990.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-kids.html',alt:'Kids printable activity books and games'},
-      {title:'Christmas 2026 Planners',subtitle:'Christmas party planning, gift lists, holiday budgets & festive organization',kicker:'07 • CHRISTMAS 2026',image:'https://images.pexels.com/photos/40894922/pexels-photo-40894922.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'#christmas-featured',alt:'Christmas gift and party planning printables'}
+      {title:'Christmas 2026 Planners',subtitle:'Christmas party planning, gift lists, holiday budgets & festive organization',kicker:'07 • CHRISTMAS 2026',image:'https://images.pexels.com/photos/40894922/pexels-photo-40894922.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'#latest-products',alt:'Christmas gift and party planning printables'}
     ];
 
     const existingSlides=slider.querySelectorAll('.hero-slide');
