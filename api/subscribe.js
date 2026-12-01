@@ -30,8 +30,8 @@ export default async function handler(req, res) {
         segments: [{ id: segmentId }],
         properties: {
           signup_source: String(source).slice(0, 120),
-          campaign: 'halloween-2026',
-          freebie: 'couples-halloween-costume-planner-2026-sample'
+          campaign: 'christmas-2026',
+          freebie: 'christmas-party-planner-sample'
         }
       })
     });
@@ -48,30 +48,30 @@ export default async function handler(req, res) {
     }
 
     // 2) Deliver the promised free sample immediately.
-    const sampleUrl = 'https://brightpathstudio.shop/couples-halloween-costume-planner-2026-sample.html';
+    const sampleUrl = 'https://avisheksingh3.gumroad.com/l/skine';
     const emailResponse = await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers,
       body: JSON.stringify({
         from: fromEmail,
         to: [email],
-        subject: '🎃 Your Free Halloween Planner Sample is Ready',
+        subject: '🎄 Your Free Christmas Planner Sample Is Ready',
         html: `
           <div style="margin:0;background:#f7f1e8;padding:32px 16px;font-family:Arial,sans-serif;color:#252126">
             <div style="max-width:620px;margin:0 auto;background:#fff;border:1px solid #e6ddd1">
-              <div style="padding:34px 32px;text-align:center;background:#351d38;color:#fff">
-                <div style="font-size:12px;letter-spacing:2px;color:#f5c66b;font-weight:700">BRIGHTPATHSTUDIO</div>
+              <div style="padding:34px 32px;text-align:center;background:#173f32;color:#fff">
+                <div style="font-size:12px;letter-spacing:2px;color:#f0d69c;font-weight:700">BRIGHTPATHSTUDIO</div>
                 <h1 style="font-family:Georgia,serif;font-weight:500;font-size:34px;line-height:1.15;margin:14px 0 8px">Your Free Printable Is Ready</h1>
-                <p style="margin:0;color:#eadfe9;line-height:1.6">Your Couples Halloween Costume Planner 2026 sample is waiting for you.</p>
+                <p style="margin:0;color:#f5eee1;line-height:1.6">Your free Christmas Party Planner sample is ready to explore.</p>
               </div>
               <div style="padding:34px 32px">
-                <p style="font-size:16px;line-height:1.7;margin-top:0">Thanks for joining BrightPathStudio. Start with the free sample to explore costume ideas, DIY planning, budgeting, party prep and couple photo planning.</p>
+                <p style="font-size:16px;line-height:1.7;margin-top:0">Thanks for joining BrightPathStudio. Start with your free Christmas Party Planner sample to organize your holiday gathering, guest list, food, decor and timeline.</p>
                 <div style="text-align:center;margin:28px 0">
-                  <a href="${sampleUrl}" style="display:inline-block;background:#351d38;color:#fff;text-decoration:none;padding:15px 24px;font-weight:700;font-size:13px;letter-spacing:.5px">OPEN YOUR FREE SAMPLE →</a>
+                  <a href="${sampleUrl}" style="display:inline-block;background:#351d38;color:#fff;text-decoration:none;padding:15px 24px;font-weight:700;font-size:13px;letter-spacing:.5px">OPEN YOUR FREE CHRISTMAS SAMPLE →</a>
                 </div>
-                <div style="padding:18px;background:#f7f1e8;border-left:3px solid #f5c66b">
-                  <strong>Want the complete planner?</strong>
-                  <p style="margin:7px 0 0;line-height:1.6">The full Couples Halloween Costume Planner 2026 is available for $11.99 on the website.</p>
+                <div style="padding:18px;background:#f7f1e8;border-left:3px solid #c6a15b">
+                  <strong>Want the complete Christmas planner?</strong>
+                  <p style="margin:7px 0 0;line-height:1.6">The complete Christmas Party Planner 2026 is available for $7.99 for a limited time.</p>
                 </div>
                 <p style="font-size:12px;color:#777;line-height:1.6;margin-bottom:0">You subscribed to receive BrightPathStudio freebies, new product releases and occasional offers. You can unsubscribe from future marketing emails at any time.</p>
               </div>
