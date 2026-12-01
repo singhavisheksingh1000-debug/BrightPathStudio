@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-10-05T00:00:00+05:30",
+  "updatedAt": "2026-12-01T12:58:00+05:30",
   "posts": [
+    {
+      "title": "Christmas Party Planning Checklist 2026: A Stress-Free Step-by-Step Guide | BrightPathStudio",
+      "description": "Use this Christmas party planning checklist to organize your guest list, budget, menu, decorations, activities and day-of timeline. Includes a free planner sample.",
+      "category": "Christmas Planning",
+      "image": "https://images.pexels.com/photos/587741/pexels-photo-587741.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "url": "/blog/christmas-party-planning-checklist.html",
+      "date": "2026-12-01T12:58:00+05:30",
+      "readTime": 7,
+      "pin": "/assets/christmas-party-checklist-pin.svg"
+    },
+    {
+      "title": "Christmas Gift Budget Planner: How to Set a Holiday Spending Plan | BrightPathStudio",
+      "description": "Create a realistic Christmas gift budget, track spending, plan gifts by person and avoid last-minute overspending with this simple holiday budget guide.",
+      "category": "Christmas Budgeting",
+      "image": "https://images.pexels.com/photos/1666065/pexels-photo-1666065.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "url": "/blog/christmas-gift-budget-planner-guide.html",
+      "date": "2026-12-01T12:57:00+05:30",
+      "readTime": 6,
+      "pin": "/assets/christmas-gift-budget-pin.svg"
+    },
+    {
+      "title": "25 Christmas Party Games for Families, Friends and Work Gatherings | BrightPathStudio",
+      "description": "Find 25 easy Christmas party games for families, adults, kids and office gatherings. Includes low-prep ideas, team games and printable-friendly activities.",
+      "category": "Christmas Activities",
+      "image": "https://images.pexels.com/photos/169190/pexels-photo-169190.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "url": "/blog/christmas-party-games-for-families.html",
+      "date": "2026-12-01T12:56:00+05:30",
+      "readTime": 7,
+      "pin": "/assets/christmas-party-games-pin.svg"
+    },
     {
       "title": "25 Halloween Party Games for Kids & Families | BrightPathStudio",
       "description": "25 easy Halloween party games for kids and families that need almost no prep. Get a free Halloween Party Pack, check freebies and explore Halloween printables.",
