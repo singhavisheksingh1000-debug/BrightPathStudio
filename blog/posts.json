@@ -1,66 +1,72 @@
 {
-  "updatedAt": "2026-12-01T12:58:00+05:30",
+  "updatedAt": "2026-12-01T11:01:30.972105+00:00",
   "posts": [
     {
-      "title": "Christmas Party Planning Checklist 2026: A Stress-Free Step-by-Step Guide | BrightPathStudio",
-      "description": "Use this Christmas party planning checklist to organize your guest list, budget, menu, decorations, activities and day-of timeline. Includes a free planner sample.",
-      "category": "Christmas Planning",
-      "image": "https://images.pexels.com/photos/587741/pexels-photo-587741.jpeg?auto=compress&cs=tinysrgb&w=1800",
-      "url": "/blog/christmas-party-planning-checklist.html",
-      "date": "2026-12-01T12:58:00+05:30",
-      "readTime": 7,
-      "pin": "/assets/christmas-party-checklist-pin.svg"
-    },
-    {
-      "title": "Christmas Gift Budget Planner: How to Set a Holiday Spending Plan | BrightPathStudio",
-      "description": "Create a realistic Christmas gift budget, track spending, plan gifts by person and avoid last-minute overspending with this simple holiday budget guide.",
-      "category": "Christmas Budgeting",
-      "image": "https://images.pexels.com/photos/1666065/pexels-photo-1666065.jpeg?auto=compress&cs=tinysrgb&w=1800",
-      "url": "/blog/christmas-gift-budget-planner-guide.html",
-      "date": "2026-12-01T12:57:00+05:30",
-      "readTime": 6,
-      "pin": "/assets/christmas-gift-budget-pin.svg"
-    },
-    {
-      "title": "25 Christmas Party Games for Families, Friends and Work Gatherings | BrightPathStudio",
+      "title": "25 Christmas Party Games for Families, Friends and Work Gatherings",
       "description": "Find 25 easy Christmas party games for families, adults, kids and office gatherings. Includes low-prep ideas, team games and printable-friendly activities.",
-      "category": "Christmas Activities",
+      "category": "BrightPathStudio Journal",
       "image": "https://images.pexels.com/photos/169190/pexels-photo-169190.jpeg?auto=compress&cs=tinysrgb&w=1800",
       "url": "/blog/christmas-party-games-for-families.html",
-      "date": "2026-12-01T12:56:00+05:30",
-      "readTime": 7,
-      "pin": "/assets/christmas-party-games-pin.svg"
-    },
-    {
-      "title": "25 Halloween Party Games for Kids & Families | BrightPathStudio",
-      "description": "25 easy Halloween party games for kids and families that need almost no prep. Get a free Halloween Party Pack, check freebies and explore Halloween printables.",
-      "category": "Halloween",
-      "image": "https://images.pexels.com/photos/34488705/pexels-photo-34488705.jpeg?auto=compress&cs=tinysrgb&w=2200",
-      "url": "/blog/halloween-party-games-for-kids.html",
-      "date": "2026-10-05T00:00:00+05:30",
+      "date": "2026-12-01T11:01:21+00:00",
       "readTime": 6
     },
     {
-      "title": "50+ Couples Halloween Costume Ideas 2026 | BrightPathStudio",
+      "title": "Christmas Gift Budget Planner: How to Set a Holiday Spending Plan",
+      "description": "Create a realistic Christmas gift budget, track spending, plan gifts by person and avoid last-minute overspending with this simple holiday budget guide.",
+      "category": "BrightPathStudio Journal",
+      "image": "https://images.pexels.com/photos/1666065/pexels-photo-1666065.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "url": "/blog/christmas-gift-budget-planner-guide.html",
+      "date": "2026-12-01T11:01:17+00:00",
+      "readTime": 6
+    },
+    {
+      "title": "Christmas Party Planning Checklist 2026: A Stress-Free Step-by-Step Guide",
+      "description": "Use this Christmas party planning checklist to organize your guest list, budget, menu, decorations, activities and day-of timeline. Includes a free planner sample.",
+      "category": "BrightPathStudio Journal",
+      "image": "https://images.pexels.com/photos/587741/pexels-photo-587741.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "url": "/blog/christmas-party-planning-checklist.html",
+      "date": "2026-12-01T11:01:14+00:00",
+      "readTime": 6
+    },
+    {
+      "title": "25 Halloween Party Games for Kids & Families | Easy No-Prep Ideas 🎃",
+      "description": "25 easy Halloween party games for kids and families that need almost no prep. Get a free Halloween Party Pack, check BrightPathStudio freebies and shop Halloween printables.",
+      "category": "Halloween 2026",
+      "image": "https://images.pexels.com/photos/34488705/pexels-photo-34488705.jpeg?auto=compress&cs=tinysrgb&w=2200",
+      "url": "/blog/halloween-party-games-for-kids.html",
+      "date": "2026-10-05T12:18:28+00:00",
+      "readTime": 6
+    },
+    {
+      "title": "50+ Couples Halloween Costume Ideas 2026 | Cute, Funny, Scary & DIY",
       "description": "Discover 50+ couples Halloween costume ideas for 2026 including cute, funny, scary, romantic, DIY and last-minute costumes. Get a free Halloween costume planner sample.",
-      "category": "Halloween",
-      "image": "/assets/couples-halloween-costume-planner-2026-pin.svg",
+      "category": "BrightPathStudio Journal",
+      "image": "https://brightpathstudio.shop/assets/couples-halloween-costume-planner-2026-pin.svg",
       "url": "/blog/couples-halloween-costume-ideas-2026.html",
-      "date": "2026-10-02T01:00:00+05:30",
-      "readTime": 8
+      "date": "2026-10-01T20:00:25+00:00",
+      "readTime": 6
     },
     {
       "title": "Ultimate Pregnancy Journal Guide | BrightPathStudio",
-      "description": "Learn what to write in a pregnancy journal from the first positive test through baby's first year.",
+      "description": "Learn what to write in a pregnancy journal from the first positive test through baby",
       "category": "Pregnancy & Baby",
       "image": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1800&q=85",
       "url": "/blog/ultimate-pregnancy-journal-guide.html",
-      "date": "2026-09-30T07:25:56+00:00",
+      "date": "2026-09-30T07:28:51+00:00",
       "readTime": 9
     },
     {
+      "title": "ADHD Planning Tips for a Less Overwhelming Week | BrightPathStudio",
+      "description": "ADHD-friendly planning tips for a less overwhelming week using clear priorities, flexible time blocks, realistic tasks and reset routines.",
+      "category": "ADHD & Productivity",
+      "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1800&q=90",
+      "url": "/blog/adhd-planning-tips.html",
+      "date": "2026-09-30T07:28:39+00:00",
+      "readTime": 3
+    },
+    {
       "title": "Pregnancy Journal Ideas | BrightPathStudio",
-      "description": "Meaningful pregnancy journal prompts for documenting milestones, emotions, memories, hopes and appointments.",
+      "description": "Meaningful pregnancy journal prompts for documenting milestones, emotions, memories, hopes, appointments and the little moments you",
       "category": "Pregnancy & Baby",
       "image": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1800&q=90",
       "url": "/blog/pregnancy-journal-ideas.html",
@@ -95,17 +101,8 @@
       "readTime": 3
     },
     {
-      "title": "50 Indoor Activities for Kids | BrightPathStudio",
-      "description": "50 simple indoor activities for kids including creative projects, movement games, learning ideas, pretend play and quiet activities.",
-      "category": "Kids",
-      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1800&q=90",
-      "url": "/blog/kids-indoor-activities.html",
-      "date": "2026-09-30T05:34:18+00:00",
-      "readTime": 3
-    },
-    {
       "title": "25 Wedding Planning Mistakes Every Bride Should Avoid | BrightPathStudio",
-      "description": "Avoid common wedding planning mistakes involving budgets, timelines, vendors, guest lists, contracts and logistics.",
+      "description": "Avoid 25 common wedding planning mistakes involving budgets, timelines, vendors, guest lists, contracts, logistics and the final week before the wedding.",
       "category": "Wedding Planning",
       "image": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1800&q=90",
       "url": "/blog/wedding-planning-mistakes.html",
@@ -113,11 +110,11 @@
       "readTime": 3
     },
     {
-      "title": "ADHD Planning Tips for a Less Overwhelming Week | BrightPathStudio",
-      "description": "Practical planning tips for creating a less overwhelming week using visible priorities, flexible time blocks and realistic task lists.",
-      "category": "ADHD & Productivity",
-      "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1800&q=90",
-      "url": "/blog/adhd-planning-tips.html",
+      "title": "50 Indoor Activities for Kids | BrightPathStudio",
+      "description": "50 simple indoor activities for kids including creative projects, movement games, learning ideas, pretend play and quiet activities for home.",
+      "category": "Kids",
+      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1800&q=90",
+      "url": "/blog/kids-indoor-activities.html",
       "date": "2026-09-30T05:34:18+00:00",
       "readTime": 3
     }
