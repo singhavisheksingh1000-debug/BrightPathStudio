@@ -109,7 +109,7 @@
       {title:"Women's Wellness & Life Reset",subtitle:'Self-care, goals, routines & a fresh start — one page at a time',kicker:'04 • WELLNESS',image:'/assets/hero-wellness.svg',href:'/category-wellness.html',alt:'Women wellness and life reset planner'},
       {title:'Students & Career Success',subtitle:'Career goals, job search, resume, interview & professional planning',kicker:'05 • STUDENTS & CAREER',image:'/assets/hero-career.svg',href:'/category-students-career.html',alt:'Student and career success planner'},
       {title:'Kids Activity Printables',subtitle:'Creative activities, puzzles, coloring, games & learning fun',kicker:'06 • KIDS & FAMILY',image:'/assets/hero-kids.svg',href:'/category-kids.html',alt:'Kids printable activity books and games'},
-      {title:'Halloween & Seasonal Printables',subtitle:'Halloween activities, party planning, crafts, games & festive fun',kicker:'07 • SEASONAL',image:'/assets/hero-seasonal.svg',href:'/category-seasonal.html',alt:'Halloween activity bundle and seasonal printable products'}
+      {title:'Christmas 2026 Planners',subtitle:'Christmas party planning, gift lists, holiday budgets & festive organization',kicker:'07 • CHRISTMAS 2026',image:'https://images.pexels.com/photos/1708601/pexels-photo-1708601.jpeg?auto=compress&cs=tinysrgb&w=1600',href:'#christmas-featured',alt:'Christmas gift and party planning printables'}
     ];
 
     const existingSlides=slider.querySelectorAll('.hero-slide');
@@ -246,12 +246,12 @@ document.addEventListener("DOMContentLoaded",function(){
   });
 });
 
-/* Halloween countdown */
+/* Christmas countdown */
 document.addEventListener("DOMContentLoaded",function(){
   const days=document.getElementById("countdown-days"),hours=document.getElementById("countdown-hours"),minutes=document.getElementById("countdown-minutes"),seconds=document.getElementById("countdown-seconds");
   if(!days||!hours||!minutes||!seconds)return;
   function tick(){
-    const now=new Date(), year=now.getFullYear(), target=new Date(year,9,31,23,59,59);
+    const now=new Date(), year=now.getFullYear(), target=new Date(year,11,25,23,59,59);
     if(now>target) target.setFullYear(year+1);
     const diff=Math.max(0,target-now);
     const d=Math.floor(diff/86400000), h=Math.floor(diff%86400000/3600000), m=Math.floor(diff%3600000/60000), s=Math.floor(diff%60000/1000);
