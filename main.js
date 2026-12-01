@@ -95,21 +95,21 @@
 
   /* =========================================
      HOMEPAGE HERO SLIDER
-     Crisp local artwork, no stock photos.
-     Covers every major BrightPathStudio store category.
+     Category-matched, high-resolution free-to-use stock photography.
+     Pexels images are listed as free on their source pages.
   ========================================= */
   function initHeroSlider(){
     const slider=document.getElementById('heroSlider');
     if(!slider)return;
 
     const slides=[
-      {title:'ADHD Life OS',subtitle:'Focus, time & task planning with less overwhelm',kicker:'01 • PRODUCTIVITY',image:'/assets/hero-adhd.svg',href:'/category-adhd.html',alt:'ADHD productivity planner and digital planning tools'},
-      {title:'Ultimate Wedding Planner',subtitle:'300+ pages to plan, organize & celebrate your perfect day',kicker:'02 • BIG MOMENTS',image:'/assets/hero-wedding.svg',href:'/category-wedding.html',alt:'Ultimate wedding planner digital printable'},
-      {title:'Pregnancy & Baby Journals',subtitle:'Capture pregnancy milestones, baby memories & first-year moments',kicker:'03 • NEW BEGINNINGS',image:'/assets/hero-pregnancy.svg',href:'/category-pregnancy-baby.html',alt:'Pregnancy journey journal and baby memory book'},
-      {title:"Women's Wellness & Life Reset",subtitle:'Self-care, goals, routines & a fresh start — one page at a time',kicker:'04 • WELLNESS',image:'/assets/hero-wellness.svg',href:'/category-wellness.html',alt:'Women wellness and life reset planner'},
-      {title:'Students & Career Success',subtitle:'Career goals, job search, resume, interview & professional planning',kicker:'05 • STUDENTS & CAREER',image:'/assets/hero-career.svg',href:'/category-students-career.html',alt:'Student and career success planner'},
-      {title:'Kids Activity Printables',subtitle:'Creative activities, puzzles, coloring, games & learning fun',kicker:'06 • KIDS & FAMILY',image:'/assets/hero-kids.svg',href:'/category-kids.html',alt:'Kids printable activity books and games'},
-      {title:'Christmas 2026 Planners',subtitle:'Christmas party planning, gift lists, holiday budgets & festive organization',kicker:'07 • CHRISTMAS 2026',image:'https://images.pexels.com/photos/1708601/pexels-photo-1708601.jpeg?auto=compress&cs=tinysrgb&w=1600',href:'#christmas-featured',alt:'Christmas gift and party planning printables'}
+      {title:'ADHD Life OS',subtitle:'Focus, time & task planning with less overwhelm',kicker:'01 • PRODUCTIVITY',image:'https://images.pexels.com/photos/36950612/pexels-photo-36950612.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-adhd.html',alt:'ADHD productivity planner and digital planning tools'},
+      {title:'Ultimate Wedding Planner',subtitle:'300+ pages to plan, organize & celebrate your perfect day',kicker:'02 • BIG MOMENTS',image:'https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=85&w=1800&auto=format&fit=crop',href:'/category-wedding.html',alt:'Ultimate wedding planner digital printable'},
+      {title:'Pregnancy & Baby Journals',subtitle:'Capture pregnancy milestones, baby memories & first-year moments',kicker:'03 • NEW BEGINNINGS',image:'https://images.pexels.com/photos/7055813/pexels-photo-7055813.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-pregnancy-baby.html',alt:'Pregnancy journey journal and baby memory book'},
+      {title:"Women's Wellness & Life Reset",subtitle:'Self-care, goals, routines & a fresh start — one page at a time',kicker:'04 • WELLNESS',image:'https://images.pexels.com/photos/8032750/pexels-photo-8032750.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-wellness.html',alt:'Women wellness and life reset planner'},
+      {title:'Students & Career Success',subtitle:'Career goals, job search, resume, interview & professional planning',kicker:'05 • STUDENTS & CAREER',image:'https://images.pexels.com/photos/7014782/pexels-photo-7014782.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-students-career.html',alt:'Student and career success planner'},
+      {title:'Kids Activity Printables',subtitle:'Creative activities, puzzles, coloring, games & learning fun',kicker:'06 • KIDS & FAMILY',image:'https://images.pexels.com/photos/8612990/pexels-photo-8612990.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-kids.html',alt:'Kids printable activity books and games'},
+      {title:'Christmas 2026 Planners',subtitle:'Christmas party planning, gift lists, holiday budgets & festive organization',kicker:'07 • CHRISTMAS 2026',image:'https://images.pexels.com/photos/40894922/pexels-photo-40894922.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'#christmas-featured',alt:'Christmas gift and party planning printables'}
     ];
 
     const existingSlides=slider.querySelectorAll('.hero-slide');
