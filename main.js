@@ -103,13 +103,14 @@
     if(!slider)return;
 
     const slides=[
+      {title:'Christmas 2026 Planners',subtitle:'Christmas party planning, gift lists, holiday budgets & festive organization',kicker:'01 • CHRISTMAS 2026',image:'https://images.pexels.com/photos/40894922/pexels-photo-40894922.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'#latest-products',alt:'Christmas gift and party planning printables'},
       {title:'ADHD Life OS',subtitle:'Focus, time & task planning with less overwhelm',kicker:'01 • PRODUCTIVITY',image:'https://images.pexels.com/photos/36950612/pexels-photo-36950612.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-adhd.html',alt:'ADHD productivity planner and digital planning tools'},
       {title:'Ultimate Wedding Planner',subtitle:'300+ pages to plan, organize & celebrate your perfect day',kicker:'02 • BIG MOMENTS',image:'https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=85&w=1800&auto=format&fit=crop',href:'/category-wedding.html',alt:'Ultimate wedding planner digital printable'},
       {title:'Pregnancy & Baby Journals',subtitle:'Capture pregnancy milestones, baby memories & first-year moments',kicker:'03 • NEW BEGINNINGS',image:'https://images.pexels.com/photos/7055813/pexels-photo-7055813.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-pregnancy-baby.html',alt:'Pregnancy journey journal and baby memory book'},
       {title:"Women's Wellness & Life Reset",subtitle:'Self-care, goals, routines & a fresh start — one page at a time',kicker:'04 • WELLNESS',image:'https://images.pexels.com/photos/8032750/pexels-photo-8032750.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-wellness.html',alt:'Women wellness and life reset planner'},
       {title:'Students & Career Success',subtitle:'Career goals, job search, resume, interview & professional planning',kicker:'05 • STUDENTS & CAREER',image:'https://images.pexels.com/photos/7014782/pexels-photo-7014782.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-students-career.html',alt:'Student and career success planner'},
       {title:'Kids Activity Printables',subtitle:'Creative activities, puzzles, coloring, games & learning fun',kicker:'06 • KIDS & FAMILY',image:'https://images.pexels.com/photos/8612990/pexels-photo-8612990.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-kids.html',alt:'Kids printable activity books and games'},
-      {title:'Christmas 2026 Planners',subtitle:'Christmas party planning, gift lists, holiday budgets & festive organization',kicker:'07 • CHRISTMAS 2026',image:'https://images.pexels.com/photos/40894922/pexels-photo-40894922.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'#latest-products',alt:'Christmas gift and party planning printables'}
+
     ];
 
     const existingSlides=slider.querySelectorAll('.hero-slide');
@@ -259,3 +260,55 @@ document.addEventListener("DOMContentLoaded",function(){
   }
   tick(); setInterval(tick,1000);
 });
+
+
+/* BrightPathStudio interactive growth tools: planner finder, budget calculator, 7-day challenge */
+(function(){
+  const $=id=>document.getElementById(id);
+  const finderButton=$('bps-find-planner');
+  const finderResult=$('bps-finder-result');
+  const recommendations={
+    celebration:{title:'Christmas Party Planner',url:'https://avisheksingh3.gumroad.com/l/kzwuui',free:'https://avisheksingh3.gumroad.com/l/skine',freeLabel:'Try the free party planner sample',note:'Organize your guest list, food, decor and party timeline.'},
+    budget:{title:'Christmas Gift & Budget Planner',url:'https://avisheksingh3.gumroad.com/l/ojpvdu',free:'https://avisheksingh3.gumroad.com/l/bijwp',freeLabel:'Try the free gift & budget sample',note:'Keep gift ideas and holiday spending in one place.'},
+    focus:{title:'ADHD Life OS collection',url:'/category-adhd.html',free:'https://avisheksingh3.gumroad.com/l/omqor',freeLabel:'Get the free 7-page starter kit',note:'Explore practical tools for focus, routines and task planning.'},
+    wedding:{title:'Wedding Planning collection',url:'/category-wedding.html',free:'/category-wedding.html',freeLabel:'Explore wedding planning resources',note:'Bring budgets, guests, timelines and milestone details together.'},
+    baby:{title:'Pregnancy & Baby collection',url:'/category-pregnancy-baby.html',free:'https://avisheksingh3.gumroad.com/l/qgidbr',freeLabel:'Get the free memory book',note:'Start organizing milestones and saving meaningful memories.'},
+    wellness:{title:'Wellness & Life Reset collection',url:'/category-wellness.html',free:'/category-wellness.html',freeLabel:'Explore wellness planning tools',note:'Find a fresh start with routines, goals and self-care planning.'}
+  };
+  if(finderButton&&finderResult){
+    finderButton.addEventListener('click',()=>{
+      const type=$('bps-plan-type')?.value||'celebration';
+      const style=$('bps-plan-style')?.value||'printable';
+      const item=recommendations[type]||recommendations.celebration;
+      const useFree=style==='free';
+      const href=useFree?item.free:item.url;
+      const label=useFree?item.freeLabel:'Explore '+item.title;
+      finderResult.innerHTML='<strong>'+item.title+'</strong><br>'+item.note+'<br><a href="'+href+'" '+(href.startsWith('http')?'target="_blank" rel="noopener noreferrer"':'')+'>'+label+' →</a>';
+    });
+  }
+  const budgetIds=['bps-budget-total','bps-budget-gifts','bps-budget-food','bps-budget-decor'];
+  const remaining=$('bps-budget-remaining'),note=$('bps-budget-note');
+  function updateBudget(){
+    if(!remaining)return;
+    const vals=budgetIds.map(id=>Math.max(0,Number($(id)?.value)||0));
+    const balance=vals[0]-vals.slice(1).reduce((a,b)=>a+b,0);
+    remaining.textContent=(balance<0?'-':'')+'$'+Math.abs(balance).toFixed(2);
+    remaining.style.color=balance<0?'#ffd1c9':'#fff';
+    if(note)note.textContent=balance<0?'You are over budget by $'+Math.abs(balance).toFixed(2)+'. Consider adjusting an expense.':'You have $'+balance.toFixed(2)+' left in your estimate.';
+  }
+  budgetIds.forEach(id=>$(id)?.addEventListener('input',updateBudget));
+  updateBudget();
+  const checks=Array.from(document.querySelectorAll('[data-bps-challenge]'));
+  const count=$('bps-challenge-count'),fill=$('bps-challenge-fill'),reset=$('bps-reset-challenge');
+  const storageKey='bps_7day_challenge_v1';
+  function renderChallenge(){
+    const done=checks.filter(c=>c.checked).length;
+    if(count)count.textContent=done+' of 7 complete';
+    if(fill)fill.style.width=(done/7*100)+'%';
+    try{localStorage.setItem(storageKey,JSON.stringify(checks.map(c=>c.checked)));}catch(e){}
+  }
+  try{const saved=JSON.parse(localStorage.getItem(storageKey)||'[]');checks.forEach((c,i)=>c.checked=!!saved[i]);}catch(e){}
+  checks.forEach(c=>c.addEventListener('change',renderChallenge));
+  if(reset)reset.addEventListener('click',()=>{checks.forEach(c=>c.checked=false);renderChallenge();});
+  renderChallenge();
+})();
