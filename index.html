@@ -352,7 +352,7 @@
   <span class="bps-christmas-santa" aria-hidden="true">🎅🛷</span>
   <span class="bps-christmas-spark one" aria-hidden="true">✦</span>
   <span class="bps-christmas-spark two" aria-hidden="true">✧</span>
-  <button class="bps-christmas-watch" id="bps-christmas-toggle" type="button" aria-expanded="false" aria-controls="bps-christmas-details" aria-label="Open the Christmas countdown">
+  <a class="bps-christmas-watch" id="bps-christmas-toggle" href="#latest-products" aria-label="Jump to the Christmas printable planners and PDF collection">
     <span class="bps-christmas-face">
       <span class="bps-christmas-brand">CHRISTMAS 2026</span>
       <span class="bps-christmas-digits" aria-live="off">
@@ -362,12 +362,12 @@
         <span class="bps-christmas-unit"><strong id="bps-xmas-seconds">--</strong><span>SECS</span></span>
       </span>
     </span>
-  </button>
+  </a>
   <div class="bps-christmas-caption">✨ THE MAGIC IS COUNTING DOWN ✨</div>
   <div class="bps-christmas-details" id="bps-christmas-details">
     <strong>Make Christmas magical!</strong>
     <p>Find thoughtful printables to make holiday planning easier.</p>
-    <a href="#latest-products">EXPLORE CHRISTMAS COLLECTION →</a>
+    <a href="#latest-products">VIEW CHRISTMAS PDF COLLECTION →</a>
   </div>
 </aside>
 <script>
@@ -394,11 +394,6 @@
     };
     Object.keys(fields).forEach(key=>{if(fields[key])fields[key].textContent=String(values[key]).padStart(2,'0');});
   }
-  toggle.addEventListener('click',function(){
-    const open=widget.classList.toggle('is-open');
-    toggle.setAttribute('aria-expanded',String(open));
-    toggle.setAttribute('aria-label',open?'Close the Christmas countdown details':'Open the Christmas countdown');
-  });
   updateChristmasClock();
   window.setInterval(updateChristmasClock,1000);
 })();
