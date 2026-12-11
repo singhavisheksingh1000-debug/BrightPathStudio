@@ -123,6 +123,26 @@
 @media(max-width:600px){.bps-christmas-widget{top:105px;right:8px;width:112px;gap:5px}.bps-christmas-watch{width:108px;height:108px}.bps-christmas-brand{font-size:6px;margin-bottom:4px}.bps-christmas-digits{gap:4px 6px;width:84%}.bps-christmas-unit strong{font-size:14px}.bps-christmas-unit span{font-size:5px;margin-top:2px}.bps-christmas-santa{font-size:21px;top:-10px}.bps-christmas-spark{font-size:9px}.bps-christmas-caption{font-size:6px;padding:5px 7px}.bps-christmas-details{width:165px;padding:10px}}
 @media(prefers-reduced-motion:reduce){.bps-christmas-watch,.bps-christmas-santa,.bps-christmas-spark{animation:none}}
 </style>
+
+<style>
+/* HER YOUNG magazine feature */
+.her-young-feature{padding:76px 0;background:linear-gradient(135deg,#f8f0e9 0%,#fffaf4 55%,#f0e4dc 100%);border-top:1px solid #eadbd1;border-bottom:1px solid #eadbd1}
+.her-young-layout{display:grid;grid-template-columns:minmax(240px,.72fr) minmax(0,1.28fr);gap:clamp(30px,6vw,78px);align-items:center;max-width:1040px}
+.her-young-cover{display:block;max-width:390px;margin:auto;box-shadow:0 24px 55px rgba(65,25,42,.2);transition:transform .25s ease,box-shadow .25s ease}
+.her-young-cover:hover{transform:translateY(-5px);box-shadow:0 30px 65px rgba(65,25,42,.25)}
+.her-young-cover img{display:block;width:100%;height:auto}
+.her-young-copy{color:#40202c}
+.her-young-eyebrow{font:10px var(--mono);letter-spacing:.14em;color:#9b6d48}
+.her-young-copy h2{font-family:"Fraunces",Georgia,serif;font-size:clamp(52px,8vw,88px);line-height:.98;letter-spacing:.035em;color:#4b1d30;margin:15px 0 9px;text-shadow:0 2px 0 rgba(255,255,255,.55)}
+.her-young-tagline{font:italic 22px/1.35 "Fraunces",Georgia,serif;color:#865d55;margin:0 0 18px}
+.her-young-copy>p:not(.her-young-tagline){font:15px/1.75 "Inter",sans-serif;color:#55454a;max-width:58ch}
+.her-young-offer{display:grid;gap:5px;padding:16px 18px;margin:22px 0;background:#f1e3d9;border-left:3px solid #4b1d30;color:#4b1d30}
+.her-young-offer strong{font:600 15px "Inter",sans-serif}.her-young-offer span{font:12px "Inter",sans-serif;color:#765e5b}
+.her-young-cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:3px;padding:16px 22px;background:#4b1d30;color:#fff9f3;text-decoration:none;font:600 11px var(--mono);letter-spacing:.07em;box-shadow:0 10px 22px rgba(75,29,48,.18);transition:background .2s ease,transform .2s ease}
+.her-young-cta:hover{background:#6b2a40;transform:translateY(-2px)}
+.her-young-copy small{display:block;margin-top:12px;color:#806d68;font:10px var(--mono);letter-spacing:.04em}
+@media(max-width:700px){.her-young-feature{padding:52px 0}.her-young-layout{grid-template-columns:1fr;gap:28px}.her-young-cover{width:min(76%,320px)}.her-young-copy{text-align:center}.her-young-copy>p:not(.her-young-tagline){margin-left:auto;margin-right:auto}.her-young-offer{text-align:left}.her-young-cta{width:100%;box-sizing:border-box}.her-young-copy h2{font-size:58px}}
+</style>
 </head>
 <body>
 <div class="seasonal-bar" role="region" aria-label="Store announcement">
@@ -190,6 +210,22 @@
  </div>
 </section>
 
+<section id="her-young-feature" class="her-young-feature" aria-labelledby="her-young-title">
+ <div class="wrap her-young-layout">
+  <a class="her-young-cover" href="https://avisheksingh3.gumroad.com/l/xuegow" target="_blank" rel="noopener noreferrer" aria-label="Get the free HER YOUNG 10-page magazine sample">
+   <img src="/assets/her-young-cover.webp" alt="HER YOUNG The Festive Edit magazine cover, December 2026 to Winter 2027" loading="lazy" width="418" height="540">
+  </a>
+  <div class="her-young-copy">
+   <span class="her-young-eyebrow">✦ FREE DIGITAL MAGAZINE SAMPLE • 10 PAGES</span>
+   <h2 id="her-young-title">HER YOUNG</h2>
+   <p class="her-young-tagline">A magazine made for the woman you are becoming.</p>
+   <p>Meet <strong>HER YOUNG</strong> — a fresh, modern magazine celebrating young women, personal style, confidence, career beginnings and the little moments that shape your next chapter.</p>
+   <div class="her-young-offer"><strong>Explore the first 10 pages — absolutely FREE.</strong><span>Preview the Festive Edit: December 2026 – Winter 2027.</span></div>
+   <a class="her-young-cta" href="https://avisheksingh3.gumroad.com/l/xuegow" target="_blank" rel="noopener noreferrer">GET YOUR FREE 10-PAGE SAMPLE <span aria-hidden="true">→</span></a>
+   <small>Instant digital sample • No shipping required</small>
+  </div>
+ </div>
+</section>
 
 <section id="free-tools" class="bps-engagement-section" aria-labelledby="bps-tools-title"><div class="wrap">
 <div class="bps-tools-heading"><span class="eyebrow">Free tools • Made to help you plan</span><h2 id="bps-tools-title">A Little Help Before You Download</h2><p>Find a printable that fits your plans, estimate your holiday budget, and take a small step each day.</p></div>

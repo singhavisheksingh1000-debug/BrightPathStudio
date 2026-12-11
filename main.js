@@ -103,6 +103,7 @@
     if(!slider)return;
 
     const slides=[
+      {title:'HER YOUNG',subtitle:'A fresh magazine for young women • Get your FREE 10-page sample',kicker:'FREE SAMPLE • HER YOUNG MAGAZINE',image:'/assets/her-young-cover.webp',href:'https://avisheksingh3.gumroad.com/l/xuegow',alt:'HER YOUNG The Festive Edit magazine cover, December 2026 to Winter 2027',specialClass:'hero-slide-her-young'},
       {title:'Christmas 2026 Planners',subtitle:'Christmas party planning, gift lists, holiday budgets & festive organization',kicker:'01 • CHRISTMAS 2026',image:'https://images.pexels.com/photos/40894922/pexels-photo-40894922.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'#latest-products',alt:'Christmas gift and party planning printables'},
       {title:'ADHD Life OS',subtitle:'Focus, time & task planning with less overwhelm',kicker:'01 • PRODUCTIVITY',image:'https://images.pexels.com/photos/36950612/pexels-photo-36950612.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-adhd.html',alt:'ADHD productivity planner and digital planning tools'},
       {title:'Ultimate Wedding Planner',subtitle:'300+ pages to plan, organize & celebrate your perfect day',kicker:'02 • BIG MOMENTS',image:'https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=85&w=1800&auto=format&fit=crop',href:'/category-wedding.html',alt:'Ultimate wedding planner digital printable'},
@@ -126,6 +127,7 @@
     slides.forEach((slide,index)=>{
       const link=document.createElement('a');
       link.className='hero-slide'+(index===0?' active is-active':'');
+      if(slide.specialClass)link.classList.add(slide.specialClass);
       link.href=slide.href;
       link.setAttribute('aria-label',`Explore ${slide.title}`);
       link.innerHTML=`<img class="hero-slide-photo" width="1600" height="1000" src="${slide.image}" alt="${slide.alt}" loading="${index===0?'eager':'lazy'}"><div class="hero-slide-shade"></div><div class="hero-slide-content"><span class="hero-slide-kicker">${slide.kicker}</span><strong>${slide.title}</strong><span>${slide.subtitle}</span><em>Explore collection →</em></div>`;
@@ -176,6 +178,15 @@
     .hero-redesigned .hero-slider .hero-slides{position:absolute;inset:0}
     .hero-redesigned .hero-slider .hero-slide{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;display:block!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important;overflow:hidden!important;text-decoration:none!important;transform:scale(1.015)!important;transition:opacity .65s ease,visibility .65s ease,transform 5s ease!important}
     .hero-redesigned .hero-slider .hero-slide.active,.hero-redesigned .hero-slider .hero-slide.is-active{opacity:1!important;visibility:visible!important;pointer-events:auto!important;z-index:2!important;transform:scale(1)!important}
+    .hero-redesigned .hero-slide-her-young{background:#f1e7dd!important}
+    .hero-redesigned .hero-slide-her-young .hero-slide-photo{width:56%!important;left:auto!important;object-fit:contain!important;object-position:right center!important;background:#f1e7dd!important}
+    .hero-redesigned .hero-slide-her-young .hero-slide-shade{background:linear-gradient(90deg,#4b1d30 0%,#4b1d30 42%,rgba(75,29,48,.84) 51%,rgba(75,29,48,.12) 70%,transparent 100%)!important}
+    .hero-redesigned .hero-slide-her-young .hero-slide-content{left:5%!important;right:auto!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;max-width:43%!important}
+    .hero-redesigned .hero-slide-her-young .hero-slide-kicker{color:#e8cda9!important;font-size:9px!important}
+    .hero-redesigned .hero-slide-her-young .hero-slide-content strong{font-size:clamp(34px,4.5vw,62px)!important;letter-spacing:.045em!important;font-family:"Fraunces",Georgia,serif!important;color:#fff8f1!important}
+    .hero-redesigned .hero-slide-her-young .hero-slide-content>span:not(.hero-slide-kicker){color:#f6e9e0!important;font-size:13px!important;line-height:1.55!important}
+    .hero-redesigned .hero-slide-her-young .hero-slide-content em{color:#f3d7ad!important;border-color:#f3d7ad!important}
+    @media(max-width:600px){.hero-redesigned .hero-slide-her-young .hero-slide-photo{width:55%!important;object-position:right center!important}.hero-redesigned .hero-slide-her-young .hero-slide-content{left:5%!important;max-width:44%!important}.hero-redesigned .hero-slide-her-young .hero-slide-content strong{font-size:30px!important}.hero-redesigned .hero-slide-her-young .hero-slide-content>span:not(.hero-slide-kicker){font-size:10px!important}.hero-redesigned .hero-slide-her-young .hero-slide-kicker{font-size:7px!important}}
     .hero-redesigned .hero-slide-photo{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;display:block!important;object-fit:cover!important;object-position:center!important;filter:none!important;opacity:1!important}
     .hero-redesigned .hero-slide-shade{position:absolute!important;inset:0!important;z-index:1!important;background:linear-gradient(180deg,rgba(255,255,255,.02) 25%,rgba(32,41,31,.76) 100%)!important;pointer-events:none!important}
     .hero-redesigned .hero-slide-content{position:absolute!important;left:28px!important;right:28px!important;bottom:28px!important;z-index:4!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;max-width:88%!important;padding:0!important;color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.28)!important;background:none!important;border:0!important}
