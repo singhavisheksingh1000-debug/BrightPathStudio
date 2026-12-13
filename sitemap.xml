@@ -1,31 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://brightpathstudio.shop/</loc></url>
+  <url><loc>https://brightpathstudio.shop/</loc><priority>1.0</priority></url>
   <url><loc>https://brightpathstudio.shop/category-adhd.html</loc></url>
   <url><loc>https://brightpathstudio.shop/category-kids.html</loc></url>
   <url><loc>https://brightpathstudio.shop/category-pregnancy-baby.html</loc></url>
-  <url><loc>https://brightpathstudio.shop/category-seasonal.html</loc></url>
+  <url><loc>https://brightpathstudio.shop/category-seasonal.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
   <url><loc>https://brightpathstudio.shop/category-students-career.html</loc></url>
   <url><loc>https://brightpathstudio.shop/category-wedding.html</loc></url>
   <url><loc>https://brightpathstudio.shop/category-wellness.html</loc></url>
-  <url><loc>https://brightpathstudio.shop/halloween-combo.html</loc></url>
-  <url><loc>https://brightpathstudio.shop/couples-halloween-costume-planner-2026.html</loc></url>
-  <url><loc>https://brightpathstudio.shop/couples-halloween-costume-planner-2026-sample.html</loc></url>
+  <url><loc>https://brightpathstudio.shop/christmas-party-planner-2026.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://brightpathstudio.shop/christmas-party-planner-2026-sample.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://brightpathstudio.shop/christmas-gift-budget-planner-2026.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://brightpathstudio.shop/christmas-gift-budget-planner-2026-sample.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://brightpathstudio.shop/blog/</loc></url>
-  <url><loc>https://brightpathstudio.shop/blog/christmas-party-planning-checklist.html</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://brightpathstudio.shop/blog/christmas-gift-budget-planner-guide.html</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://brightpathstudio.shop/blog/christmas-party-games-for-families.html</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://brightpathstudio.shop/blog/christmas-party-planning-checklist.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://brightpathstudio.shop/blog/christmas-gift-budget-planner-guide.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://brightpathstudio.shop/blog/christmas-party-games-for-families.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://brightpathstudio.shop/blog/adhd-planning-tips.html</loc></url>
   <url><loc>https://brightpathstudio.shop/blog/adhd-productivity/adhd-weekly-planning-low-overwhelm-system/</loc></url>
-  <url><loc>https://brightpathstudio.shop/blog/halloween-party-checklist.html</loc></url>
-  <url><loc>https://brightpathstudio.shop/blog/halloween-party-games-for-kids.html</loc><lastmod>2026-10-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://brightpathstudio.shop/blog/halloween-planner-diy-kids-activities.html</loc></url>
   <url><loc>https://brightpathstudio.shop/blog/kids-indoor-activities.html</loc></url>
   <url><loc>https://brightpathstudio.shop/blog/life-reset-guide.html</loc></url>
   <url><loc>https://brightpathstudio.shop/blog/pregnancy-journal-ideas.html</loc></url>
   <url><loc>https://brightpathstudio.shop/blog/ultimate-pregnancy-journal-guide.html</loc></url>
   <url><loc>https://brightpathstudio.shop/blog/wedding-planning-mistakes.html</loc></url>
-  <url><loc>https://brightpathstudio.shop/blog/couples-halloween-costume-ideas-2026.html</loc><lastmod>2026-10-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://brightpathstudio.shop/articles/adhd-planning-tips.html</loc></url>
   <url><loc>https://brightpathstudio.shop/articles/adhd-weekly-planning-guide.html</loc></url>
   <url><loc>https://brightpathstudio.shop/articles/indoor-activities-kids-guide.html</loc></url>
@@ -39,6 +36,5 @@
   <url><loc>https://brightpathstudio.shop/refund-policy.html</loc></url>
   <url><loc>https://brightpathstudio.shop/terms-of-service.html</loc></url>
   <url><loc>https://brightpathstudio.shop/disclaimer.html</loc></url>
-  <url><loc>https://brightpathstudio.shop/halloween-2026.html</loc></url>
   <url><loc>https://brightpathstudio.shop/blog/confident-woman-in-your-20s.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
