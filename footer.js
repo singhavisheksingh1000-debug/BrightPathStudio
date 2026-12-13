@@ -116,15 +116,15 @@ document.addEventListener('DOMContentLoaded', async () => {
       card.className = 'product-card product-card-free';
       card.dataset.newFreeProduct = 'true';
       card.innerHTML = `
-        <div class="product-media" style="--tab-c:var(--c-wellness); --img:url('https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=85&w=900&auto=format&fit=crop');">
+        <div class="product-media" style="--tab-c:var(--c-wellness); --img:url('https://images.pexels.com/photos/1666065/pexels-photo-1666065.jpeg?auto=compress&cs=tinysrgb&w=900');">
           <span class="badge badge-free">NEW • FREE DOWNLOAD</span>
           <span class="product-cat">FREE RESOURCE</span>
         </div>
         <div class="product-body">
-          <h3>Free Halloween Party Pack 🎃 for Kids</h3>
-          <p>🎁 Download the newest free BrightPathStudio resource and explore a practical printable designed to help you plan, organize, or remember what matters.</p>
+          <h3>Free Christmas Gift & Budget Planner Sample</h3>
+          <p>Preview the Christmas Gift & Budget Planner with a free printable sample before choosing the complete 45-page planner.</p>
           <div class="product-foot"><span class="rating">★★★★★</span><span class="price">FREE</span></div>
-          <a class="btn btn-primary" href="https://avisheksingh3.gumroad.com/l/vwajjp" target="_blank" rel="noopener noreferrer">GET IT FREE →</a>
+          <a class="btn btn-primary" href="https://avisheksingh3.gumroad.com/l/bijwp" target="_blank" rel="noopener noreferrer">GET IT FREE →</a>
         </div>`;
       grid.appendChild(card);
     }
