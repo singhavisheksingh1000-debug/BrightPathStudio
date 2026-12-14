@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-14T16:00:00+05:30",
+  "updatedAt": "2026-12-14T17:31:04.107629+00:00",
   "posts": [
     {
-      "title": "HER YOUNG – The Festive Edit: Fashion, Beauty & Lifestyle Digital Magazine",
-      "description": "Discover HER YOUNG – The Festive Edit, a digital magazine for young women featuring winter fashion, Christmas nail designs, festive beauty, self-care and confidence. Read the feature and choose the free 10-page sample or complete magazine.",
-      "category": "HER YOUNG Magazine",
+      "title": "HER YOUNG – The Festive Edit | Fashion, Beauty & Lifestyle Magazine",
+      "description": "Explore HER YOUNG – The Festive Edit, a digital magazine for young women featuring winter fashion, Christmas nail designs, festive beauty, self-care and confidence. Get the free sample or complete edition.",
+      "category": "BrightPathStudio Journal",
       "image": "https://brightpathstudio.shop/assets/her-young-cover.webp",
       "url": "/blog/her-young-festive-edit-magazine.html",
-      "date": "2026-12-14T16:00:00+05:30",
+      "date": "2026-12-14T17:30:50+00:00",
       "readTime": 4
     },
     {
@@ -110,20 +110,20 @@
       "readTime": 8
     },
     {
-      "title": "Ultimate Halloween Party Planning Checklist | BrightPathStudio",
-      "description": "Use this Halloween party planning checklist to organize guests, theme, decorations, food, games, costumes, music, safety and cleanup.",
-      "category": "Halloween",
-      "image": "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1800&q=90",
-      "url": "/blog/halloween-party-checklist.html",
-      "date": "2026-09-30T05:34:18+00:00",
-      "readTime": 3
-    },
-    {
       "title": "25 Wedding Planning Mistakes Every Bride Should Avoid | BrightPathStudio",
       "description": "Avoid 25 common wedding planning mistakes involving budgets, timelines, vendors, guest lists, contracts, logistics and the final week before the wedding.",
       "category": "Wedding Planning",
       "image": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1800&q=90",
       "url": "/blog/wedding-planning-mistakes.html",
+      "date": "2026-09-30T05:34:18+00:00",
+      "readTime": 3
+    },
+    {
+      "title": "Ultimate Halloween Party Planning Checklist | BrightPathStudio",
+      "description": "Use this Halloween party planning checklist to organize guests, theme, decorations, food, games, costumes, music, safety and cleanup.",
+      "category": "Halloween",
+      "image": "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1800&q=90",
+      "url": "/blog/halloween-party-checklist.html",
       "date": "2026-09-30T05:34:18+00:00",
       "readTime": 3
     },
