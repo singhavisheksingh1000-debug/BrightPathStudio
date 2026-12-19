@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-14T17:31:04.107629+00:00",
+  "updatedAt": "2026-12-19T17:38:26.834546+00:00",
   "posts": [
+    {
+      "title": "Ultimate Pregnancy Journal Guide | BrightPathStudio",
+      "description": "Learn what to write in a pregnancy journal from the first positive test through baby",
+      "category": "Pregnancy & Baby",
+      "image": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1800&q=85",
+      "url": "/blog/ultimate-pregnancy-journal-guide.html",
+      "date": "2026-12-19T17:38:10+00:00",
+      "readTime": 9
+    },
+    {
+      "title": "How to Reset Your Life | BrightPathStudio",
+      "description": "A gentle life reset guide for clearing mental clutter, choosing priorities, simplifying routines and creating a manageable next step.",
+      "category": "Life Reset",
+      "image": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=1800&q=90",
+      "url": "/blog/life-reset-guide.html",
+      "date": "2026-12-19T17:38:10+00:00",
+      "readTime": 3
+    },
+    {
+      "title": "Halloween Planner + 25 Kids Activities | BrightPathStudio",
+      "description": "Plan Halloween with a practical party planner, budget checklist, 25 DIY kids activities, screen-free crafts and printable ideas.",
+      "category": "Halloween",
+      "image": "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1800&q=90",
+      "url": "/blog/halloween-planner-diy-kids-activities.html",
+      "date": "2026-12-19T17:38:10+00:00",
+      "readTime": 8
+    },
     {
       "title": "HER YOUNG – The Festive Edit | Fashion, Beauty & Lifestyle Magazine",
       "description": "Explore HER YOUNG – The Festive Edit, a digital magazine for young women featuring winter fashion, Christmas nail designs, festive beauty, self-care and confidence. Get the free sample or complete edition.",
@@ -65,15 +92,6 @@
       "readTime": 6
     },
     {
-      "title": "Ultimate Pregnancy Journal Guide | BrightPathStudio",
-      "description": "Learn what to write in a pregnancy journal from the first positive test through baby",
-      "category": "Pregnancy & Baby",
-      "image": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1800&q=85",
-      "url": "/blog/ultimate-pregnancy-journal-guide.html",
-      "date": "2026-09-30T07:28:51+00:00",
-      "readTime": 9
-    },
-    {
       "title": "ADHD Planning Tips for a Less Overwhelming Week | BrightPathStudio",
       "description": "ADHD-friendly planning tips for a less overwhelming week using clear priorities, flexible time blocks, realistic tasks and reset routines.",
       "category": "ADHD & Productivity",
@@ -92,22 +110,13 @@
       "readTime": 3
     },
     {
-      "title": "How to Reset Your Life | BrightPathStudio",
-      "description": "A gentle life reset guide for clearing mental clutter, choosing priorities, simplifying routines and creating a manageable next step.",
-      "category": "Life Reset",
-      "image": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=1800&q=90",
-      "url": "/blog/life-reset-guide.html",
-      "date": "2026-09-30T07:25:50+00:00",
+      "title": "50 Indoor Activities for Kids | BrightPathStudio",
+      "description": "50 simple indoor activities for kids including creative projects, movement games, learning ideas, pretend play and quiet activities for home.",
+      "category": "Kids",
+      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1800&q=90",
+      "url": "/blog/kids-indoor-activities.html",
+      "date": "2026-09-30T05:34:18+00:00",
       "readTime": 3
-    },
-    {
-      "title": "Halloween Planner + 25 Kids Activities | BrightPathStudio",
-      "description": "Plan Halloween with a practical party planner, budget checklist, 25 DIY kids activities, screen-free crafts and printable ideas.",
-      "category": "Halloween",
-      "image": "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1800&q=90",
-      "url": "/blog/halloween-planner-diy-kids-activities.html",
-      "date": "2026-09-30T07:25:47+00:00",
-      "readTime": 8
     },
     {
       "title": "25 Wedding Planning Mistakes Every Bride Should Avoid | BrightPathStudio",
@@ -124,15 +133,6 @@
       "category": "Halloween",
       "image": "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1800&q=90",
       "url": "/blog/halloween-party-checklist.html",
-      "date": "2026-09-30T05:34:18+00:00",
-      "readTime": 3
-    },
-    {
-      "title": "50 Indoor Activities for Kids | BrightPathStudio",
-      "description": "50 simple indoor activities for kids including creative projects, movement games, learning ideas, pretend play and quiet activities for home.",
-      "category": "Kids",
-      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1800&q=90",
-      "url": "/blog/kids-indoor-activities.html",
       "date": "2026-09-30T05:34:18+00:00",
       "readTime": 3
     }
