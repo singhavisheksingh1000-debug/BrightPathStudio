@@ -103,8 +103,8 @@
     if(!slider)return;
 
     const slides=[
+      {title:'January Reset',subtitle:'Start free • Reset in 7 • ADHD Life OS',kicker:'JANUARY RESET • START FREE',image:'https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=85&w=1800&auto=format&fit=crop',href:'#january-reset',alt:'Planner and notebook for a January reset'},
       {title:'HER YOUNG',subtitle:'A fresh magazine for young women • Get your FREE 10-page sample',kicker:'FREE SAMPLE • HER YOUNG MAGAZINE',image:'/assets/her-young-cover.webp',href:'https://avisheksingh3.gumroad.com/l/xuegow',alt:'HER YOUNG The Festive Edit magazine cover, December 2026 to Winter 2027',specialClass:'hero-slide-her-young'},
-      {title:'Christmas 2026 Planners',subtitle:'Christmas party planning, gift lists, holiday budgets & festive organization',kicker:'01 • CHRISTMAS 2026',image:'https://images.pexels.com/photos/40894922/pexels-photo-40894922.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'#latest-products',alt:'Christmas gift and party planning printables'},
       {title:'ADHD Life OS',subtitle:'Focus, time & task planning with less overwhelm',kicker:'01 • PRODUCTIVITY',image:'https://images.pexels.com/photos/36950612/pexels-photo-36950612.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-adhd.html',alt:'ADHD productivity planner and digital planning tools'},
       {title:'Ultimate Wedding Planner',subtitle:'300+ pages to plan, organize & celebrate your perfect day',kicker:'02 • BIG MOMENTS',image:'https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=85&w=1800&auto=format&fit=crop',href:'/category-wedding.html',alt:'Ultimate wedding planner digital printable'},
       {title:'Pregnancy & Baby Journals',subtitle:'Capture pregnancy milestones, baby memories & first-year moments',kicker:'03 • NEW BEGINNINGS',image:'https://images.pexels.com/photos/7055813/pexels-photo-7055813.jpeg?auto=compress&cs=tinysrgb&w=1800',href:'/category-pregnancy-baby.html',alt:'Pregnancy journey journal and baby memory book'},
@@ -258,19 +258,6 @@ document.addEventListener("DOMContentLoaded",function(){
   });
 });
 
-/* Christmas countdown */
-document.addEventListener("DOMContentLoaded",function(){
-  const days=document.getElementById("countdown-days"),hours=document.getElementById("countdown-hours"),minutes=document.getElementById("countdown-minutes"),seconds=document.getElementById("countdown-seconds");
-  if(!days||!hours||!minutes||!seconds)return;
-  function tick(){
-    const now=new Date(), year=now.getFullYear(), target=new Date(year,11,25,23,59,59);
-    if(now>target) target.setFullYear(year+1);
-    const diff=Math.max(0,target-now);
-    const d=Math.floor(diff/86400000), h=Math.floor(diff%86400000/3600000), m=Math.floor(diff%3600000/60000), s=Math.floor(diff%60000/1000);
-    days.textContent=String(d).padStart(2,"0"); hours.textContent=String(h).padStart(2,"0"); minutes.textContent=String(m).padStart(2,"0"); seconds.textContent=String(s).padStart(2,"0");
-  }
-  tick(); setInterval(tick,1000);
-});
 
 
 /* BrightPathStudio interactive growth tools: planner finder, budget calculator, 7-day challenge */
@@ -279,8 +266,8 @@ document.addEventListener("DOMContentLoaded",function(){
   const finderButton=$('bps-find-planner');
   const finderResult=$('bps-finder-result');
   const recommendations={
-    celebration:{title:'Christmas Party Planner',url:'https://avisheksingh3.gumroad.com/l/kzwuui',free:'https://avisheksingh3.gumroad.com/l/skine',freeLabel:'Try the free party planner sample',note:'Organize your guest list, food, decor and party timeline.'},
-    budget:{title:'Christmas Gift & Budget Planner',url:'https://avisheksingh3.gumroad.com/l/ojpvdu',free:'https://avisheksingh3.gumroad.com/l/bijwp',freeLabel:'Try the free gift & budget sample',note:'Keep gift ideas and holiday spending in one place.'},
+    celebration:{title:'Reset in 7 ADHD Planner',url:'/reset-in-7.html',free:'/free-reset-kit.html',freeLabel:'Get the free starter kit',note:'One small mission a day for a gentle fresh start.'},
+    budget:{title:'ADHD Life OS money and life-admin tools',url:'/adhd-life-os.html',free:'/free-reset-kit.html',freeLabel:'Get the free starter kit',note:'Keep money tasks, bills and life admin in one calm system.'},
     focus:{title:'ADHD Life OS collection',url:'/category-adhd.html',free:'https://avisheksingh3.gumroad.com/l/omqor',freeLabel:'Get the free 7-page starter kit',note:'Explore practical tools for focus, routines and task planning.'},
     wedding:{title:'Wedding Planning collection',url:'/category-wedding.html',free:'/category-wedding.html',freeLabel:'Explore wedding planning resources',note:'Bring budgets, guests, timelines and milestone details together.'},
     baby:{title:'Pregnancy & Baby collection',url:'/category-pregnancy-baby.html',free:'https://avisheksingh3.gumroad.com/l/qgidbr',freeLabel:'Get the free memory book',note:'Start organizing milestones and saving meaningful memories.'},
