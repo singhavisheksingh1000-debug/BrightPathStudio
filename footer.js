@@ -14,13 +14,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   const header = document.querySelector('header');
   if (header && !document.querySelector('.site-announcement')) {
     const announcements = [
-      { type:'NEW', label:'CHRISTMAS PARTY PLANNING CHECKLIST', text:'Use a practical checklist to organize your holiday gathering', href:'/blog/christmas-party-planning-checklist.html', cta:'READ THE CHECKLIST →' },
-      { type:'NEW', label:'NEW: Ultimate Pregnancy Journal Guide', text:'What to write from the first positive test to baby’s first year', href:'/blog/ultimate-pregnancy-journal-guide.html', cta:'READ THE GUIDE →' },
-      { type:'FREE', label:'FREE MEMORY BOOK', text:'Start capturing pregnancy & newborn memories today', href:'https://avisheksingh3.gumroad.com/l/qgidbr', cta:'GET IT FREE →' },
+      { type:'FREE', label:'FREE ADHD STARTER KIT', text:'Reset a scattered day in 15 minutes', href:'/free-reset-kit.html', cta:'START FREE →' },
+      { type:'NEW', label:'RESET IN 7 ADHD PLANNER', text:'One small mission a day for seven days', href:'/reset-in-7.html', cta:'SEE RESET IN 7 →' },
+      { type:'FEATURED', label:'ADHD LIFE OS DIGITAL PLANNER', text:'70+ hyperlinked pages for focus and routines', href:'/adhd-life-os.html', cta:'EXPLORE LIFE OS →' },
+      { type:'GUIDE', label:'ADHD PLANNING TIPS', text:'Plan a less overwhelming week', href:'/blog/adhd-planning-tips.html', cta:'READ THE GUIDE →' },
       { type:'FEATURED', label:'300+ PAGE WEDDING PLANNER', text:'Plan your wedding with one beautiful all-in-one planner', href:'/category-wedding.html', cta:'SEE WHAT’S INSIDE →' },
-      { type:'SEASONAL', label:'🎄 CHRISTMAS PARTY PLANNER 2026', text:'Organize your holiday gathering with the complete printable planner', href:'/christmas-party-planner-2026.html', cta:'EXPLORE THE PLANNER →' },
-      { type:'FREE', label:'FREE CHRISTMAS PARTY PLANNER SAMPLE', text:'Preview the holiday hosting planner before choosing the full version', href:'/christmas-party-planner-2026-sample.html', cta:'GET THE FREE SAMPLE →' },
-      { type:'SEASONAL', label:'CHRISTMAS GIFT & BUDGET PLANNER', text:'Plan thoughtful gifts and keep holiday spending organized', href:'/christmas-gift-budget-planner-2026.html', cta:'EXPLORE THE PLANNER →' }
+      { type:'GUIDE', label:'ULTIMATE PREGNANCY JOURNAL GUIDE', text:'What to write from the first positive test to baby’s first year', href:'/blog/ultimate-pregnancy-journal-guide.html', cta:'READ THE GUIDE →' }
     ];
 
     const bar = document.createElement('div');
@@ -109,12 +108,12 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Add the latest free Gumroad product to the homepage Free Resources grid.
   const freeSection = document.getElementById('free-resources');
-  if (freeSection && !freeSection.querySelector('[data-new-free-product]')) {
+  if (freeSection && !freeSection.querySelector('[data-new-free-product-disabled]')) {
     const grid = freeSection.querySelector('.products-grid');
     if (grid) {
       const card = document.createElement('article');
       card.className = 'product-card product-card-free';
-      card.dataset.newFreeProduct = 'true';
+      card.dataset.newFreeProductDisabled = 'true';
       card.innerHTML = `
         <div class="product-media" style="--tab-c:var(--c-wellness); --img:url('https://images.pexels.com/photos/1666065/pexels-photo-1666065.jpeg?auto=compress&cs=tinysrgb&w=900');">
           <span class="badge badge-free">NEW • FREE DOWNLOAD</span>
@@ -126,7 +125,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           <div class="product-foot"><span class="rating">★★★★★</span><span class="price">FREE</span></div>
           <a class="btn btn-primary" href="https://avisheksingh3.gumroad.com/l/bijwp" target="_blank" rel="noopener noreferrer">GET IT FREE →</a>
         </div>`;
-      grid.appendChild(card);
+      /* Seasonal card disabled in January internal-linking preview. */
     }
   }
 

@@ -9,13 +9,13 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!shopItem) return;
 
   const categories = [
-    {href:'/category-adhd.html',image:'https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=82&w=500&auto=format&fit=crop',alt:'Open notebook and planning tools for ADHD and productivity',name:'ADHD & Productivity',text:'Focus, time & task planning'},
+    {href:'/category-adhd.html',image:'https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=82&w=500&auto=format&fit=crop',alt:'Open notebook and planning tools for ADHD and productivity',name:'ADHD Planners',text:'Focus, time & task planning'},
     {href:'/category-wedding.html',image:'https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=82&w=500&auto=format&fit=crop',alt:'Romantic wedding celebration',name:'Wedding',text:'Plan the day you will remember forever'},
     {href:'/category-pregnancy-baby.html',image:'https://images.unsplash.com/photo-1491021709335-5c6d2f6c6a7d?q=82&w=500&auto=format&fit=crop',alt:'Pregnancy and new beginnings',name:'Pregnancy & Baby',text:'Capture precious new beginnings'},
     {href:'/category-wellness.html',image:'https://images.unsplash.com/photo-1499209974431-9dddcece7f88?q=82&w=500&auto=format&fit=crop',alt:'Woman enjoying a calm wellness moment',name:"Women's Wellness",text:'Reset, reflect & rebalance'},
     {href:'/category-students-career.html',image:'/assets/hero-career.svg',alt:'Students and career success planning',name:'Students & Career',text:'Study, jobs & professional growth'},
     {href:'/category-kids.html',image:'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?q=82&w=500&auto=format&fit=crop',alt:'Happy children playing together',name:'Kids & Family',text:'Creative, screen-free fun'},
-    {href:'/category-seasonal.html',image:'/assets/hero-seasonal.svg',alt:'Halloween and seasonal printable collection',name:'Halloween & Seasonal',text:'Party planning, crafts & festive fun'}
+    {href:'/category-seasonal.html',image:'/assets/hero-seasonal.svg',alt:'Halloween and seasonal printable collection',name:'Seasonal',text:'Christmas, Halloween & holiday printables'}
   ];
 
   shopItem.classList.add('shop-menu');
@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <div class="shop-visual-menu" id="shopVisualMenu" role="menu">
       <div class="shop-visual-head"><span>EXPLORE BRIGHTPATHSTUDIO</span><strong>Choose something made for your moment.</strong></div>
       <div class="shop-visual-grid">${categories.map(c => `<a href="${c.href}" role="menuitem"><img src="${c.image}" alt="${c.alt}"><span><b>${c.name}</b><small>${c.text}</small></span></a>`).join('')}</div>
-      <div class="shop-visual-footer"><span>🎁 Free resources available</span><a href="/category-seasonal.html">See seasonal collection →</a></div>
+      <div class="shop-visual-footer"><span>🎁 Free ADHD starter kit</span><a href="/free-reset-kit.html">Start free →</a></div>
     </div>`;
 
   const trigger = shopItem.querySelector('.shop-menu-trigger');
