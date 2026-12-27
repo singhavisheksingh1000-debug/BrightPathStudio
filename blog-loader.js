@@ -13,6 +13,8 @@
     .then(r => r.ok ? r.json() : Promise.reject(new Error('Blog index unavailable')))
     .then(data => {
       const posts = Array.isArray(data.posts) ? data.posts.slice().sort((a,b) => new Date(b.date) - new Date(a.date)) : [];
+      const seasonalPattern = /christmas|halloween|santa/i;
+      const homepagePosts = posts.filter(p => !seasonalPattern.test(`${p.title} ${p.description} ${p.category} ${p.url}`));
       if (!posts.length) return;
 
       /* Add a professional Blog dropdown to every site header. */
@@ -24,7 +26,7 @@
           li.className = 'dynamic-blog-nav';
           li.innerHTML = '<a href="/blog/" aria-haspopup="true">Journal <span aria-hidden="true">⌄</span></a>' +
             '<div class="dynamic-blog-dropdown"><a class="dynamic-blog-all" href="/blog/">All Articles</a>' +
-            posts.slice(0,5).map((p,i) => `<a href="${esc(p.url)}"><small>${i===0?'NEW • ':''}${esc(p.category)}</small>${esc(p.title)}</a>`).join('') + '</div>';
+            (isHome ? homepagePosts : posts).slice(0,5).map((p,i) => `<a href="${esc(p.url)}"><small>${i===0?'NEW • ':''}${esc(p.category)}</small>${esc(p.title)}</a>`).join('') + '</div>';
           links.appendChild(li);
         } else {
           const a = document.createElement('a');
@@ -49,7 +51,7 @@
       const section = document.querySelector('#blog.blog-teaser, section#blog');
       const grid = section && section.querySelector('.blog-placeholder-grid');
       if (grid) {
-        grid.innerHTML = posts.slice(0,6).map((p,i) => `<a class="blog-article-link" href="${esc(p.url)}">${p.image ? `<span class="blog-article-image"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="${i===0?'eager':'lazy'}"></span>` : ''}<span class="blog-label">${esc(p.category)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><span class="blog-meta">${esc(formatDate(p.date))} · ${esc(p.readTime || 5)} min read</span><span class="blog-read-more">Read article →</span></a>`).join('');
+        grid.innerHTML = homepagePosts.slice(0,6).map((p,i) => `<a class="blog-article-link" href="${esc(p.url)}">${p.image ? `<span class="blog-article-image"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="${i===0?'eager':'lazy'}"></span>` : ''}<span class="blog-label">${esc(p.category)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><span class="blog-meta">${esc(formatDate(p.date))} · ${esc(p.readTime || 5)} min read</span><span class="blog-read-more">Read article →</span></a>`).join('');
       }
 
       /* If the current page is the blog index, render the complete archive. */
