@@ -24,9 +24,9 @@
         if (links) {
           const li = document.createElement('li');
           li.className = 'dynamic-blog-nav';
-          li.innerHTML = '<a href="/blog/" aria-haspopup="true">Journal <span aria-hidden="true">⌄</span></a>' +
+          li.innerHTML = '<a href="/blog/" target="_blank" rel="noopener" aria-haspopup="true">Journal <span aria-hidden="true">⌄</span></a>' +
             '<div class="dynamic-blog-dropdown"><a class="dynamic-blog-all" href="/blog/">All Articles</a>' +
-            (isHome ? homepagePosts : posts).slice(0,5).map((p,i) => `<a href="${esc(p.url)}"><small>${i===0?'NEW • ':''}${esc(p.category)}</small>${esc(p.title)}</a>`).join('') + '</div>';
+            (isHome ? homepagePosts : posts).slice(0,5).map((p,i) => `<a href="${esc(p.url)}" target="_blank" rel="noopener"><small>${i===0?'NEW • ':''}${esc(p.category)}</small>${esc(p.title)}</a>`).join('') + '</div>';
           links.appendChild(li);
         } else {
           const a = document.createElement('a');
@@ -51,7 +51,7 @@
       const section = document.querySelector('#blog.blog-teaser, section#blog');
       const grid = section && section.querySelector('.blog-placeholder-grid');
       if (grid) {
-        grid.innerHTML = homepagePosts.slice(0,6).map((p,i) => `<a class="blog-article-link" href="${esc(p.url)}">${p.image ? `<span class="blog-article-image"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="${i===0?'eager':'lazy'}"></span>` : ''}<span class="blog-label">${esc(p.category)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><span class="blog-meta">${esc(formatDate(p.date))} · ${esc(p.readTime || 5)} min read</span><span class="blog-read-more">Read article →</span></a>`).join('');
+        grid.innerHTML = homepagePosts.slice(0,6).map((p,i) => `<a class="blog-article-link" href="${esc(p.url)}" target="_blank" rel="noopener">${p.image ? `<span class="blog-article-image"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="${i===0?'eager':'lazy'}"></span>` : ''}<span class="blog-label">${esc(p.category)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><span class="blog-meta">${esc(formatDate(p.date))} · ${esc(p.readTime || 5)} min read</span><span class="blog-read-more">Read article →</span></a>`).join('');
       }
 
       /* If the current page is the blog index, render the complete archive. */
@@ -70,7 +70,7 @@
           });
           if (count) count.textContent = `${visible.length} article${visible.length === 1 ? '' : 's'}`;
           if (!gridEl) return;
-          gridEl.innerHTML = visible.map((p,i) => `<article class="article-card ${i===0 && !q && f==='all' ? 'is-latest' : ''}"><a href="${esc(p.url)}" class="article-card-media">${p.image ? `<img width="1200" height="800" src="${esc(p.image)}" alt="${esc(p.title)}" loading="${i<2?'eager':'lazy'}">` : '<span class="article-card-placeholder">BrightPathStudio Journal</span>'}</a><div class="article-card-body"><div class="article-card-meta"><span>${esc(p.category)}</span><time datetime="${esc(p.date)}">${esc(formatDate(p.date))}</time></div><h2><a href="${esc(p.url)}">${esc(p.title)}</a></h2><p>${esc(p.description)}</p><a class="read-link" href="${esc(p.url)}">Read article <span>→</span></a></div></article>`).join('') || '<div class="blog-empty"><strong>No articles found.</strong><span>Try another search or category.</span></div>';
+          gridEl.innerHTML = visible.map((p,i) => `<article class="article-card ${i===0 && !q && f==='all' ? 'is-latest' : ''}"><a href="${esc(p.url)}" class="article-card-media" target="_blank" rel="noopener">${p.image ? `<img width="1200" height="800" src="${esc(p.image)}" alt="${esc(p.title)}" loading="${i<2?'eager':'lazy'}">` : '<span class="article-card-placeholder">BrightPathStudio Journal</span>'}</a><div class="article-card-body"><div class="article-card-meta"><span>${esc(p.category)}</span><time datetime="${esc(p.date)}">${esc(formatDate(p.date))}</time></div><h2><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></h2><p>${esc(p.description)}</p><a class="read-link" href="${esc(p.url)}" target="_blank" rel="noopener">Read article <span>→</span></a></div></article>`).join('') || '<div class="blog-empty"><strong>No articles found.</strong><span>Try another search or category.</span></div>';
         };
         if (search) search.addEventListener('input', render);
         if (filter) filter.addEventListener('change', render);
